@@ -1,4 +1,4 @@
-agragdo y borrado de un 2do archivo azul
+cambio en el sistema azul para que me de un mensajel
 para probar si va al local
 
 esto se agrego de forma local
